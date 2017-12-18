@@ -1,1 +1,1 @@
-* [NodeRed]
+* (NodeRed)
