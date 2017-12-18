@@ -54,8 +54,10 @@ if(charging) {
 
 Die Funktion erwartet als Werte:
 
- flow.reading | Den Zählerstand des Netzanschlusses in Watt-Stunden (Wh) 
- flow.zipcode | Postleitzahl in Deutschland 
- flow.charged | Für die Ladung verwendete Elektrizität in Watt-Stunden (Wh) 
+Variable | Bedeutung
+--- | --- 
+flow.reading | Den Zählerstand des Netzanschlusses in Watt-Stunden (Wh) 
+flow.zipcode | Postleitzahl in Deutschland 
+flow.charged | Für die Ladung verwendete Elektrizität in Watt-Stunden (Wh) 
 
 
